@@ -23,8 +23,12 @@
   <meta property="og:description" content="Agricultural Engineer specializing in raspberry, blueberry and blackberry production in Egypt.">
   <meta property="og:url" content="https://ahmedzidan15.github.io/">
   <meta property="og:site_name" content="Ahmed Zidan">
+  <meta property="og:image" content="https://ahmedzidan15.github.io/IMG_1515.jpeg">
+  <meta property="og:image:alt" content="Ahmed Zidan - Agricultural Engineer">
 
-  <!-- Structured Data: Personal Identity and Website -->
+  <link rel="image_src" href="https://ahmedzidan15.github.io/IMG_1515.jpeg">
+
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,6 +38,7 @@
         "@id": "https://ahmedzidan15.github.io/#person",
         "name": "Ahmed Zidan",
         "url": "https://ahmedzidan15.github.io/",
+        "image": "https://ahmedzidan15.github.io/IMG_1515.jpeg",
         "jobTitle": "Agricultural Engineer",
         "description": "Agricultural Engineer specializing in berry production in Egypt, with professional experience in raspberry and blueberry production and knowledge of blackberry production, protected agriculture and berry farm operations.",
         "knowsAbout": [
@@ -74,6 +79,10 @@
         "description": "Professional profile, agricultural experience and berry production expertise of Ahmed Zidan in Egypt.",
         "about": {
           "@id": "https://ahmedzidan15.github.io/#person"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://ahmedzidan15.github.io/IMG_1515.jpeg"
         },
         "isPartOf": {
           "@id": "https://ahmedzidan15.github.io/#website"
@@ -142,7 +151,27 @@
 
     .hero {
       background: linear-gradient(135deg, var(--cream), #edf3ed);
-      padding: 88px 0 76px;
+      padding: 75px 0 76px;
+      text-align: center;
+    }
+
+    .profile-photo {
+      margin: 0 auto 30px;
+      text-align: center;
+    }
+
+    .profile-photo img {
+      display: block;
+      width: 230px;
+      height: 230px;
+      max-width: 70vw;
+      max-height: 70vw;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.13);
+      margin: auto;
     }
 
     .eyebrow {
@@ -165,11 +194,13 @@
       font-size: clamp(1.08rem, 2vw, 1.28rem);
       max-width: 760px;
       color: #43564e;
+      margin: auto;
     }
 
     .actions {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 12px;
       margin-top: 30px;
     }
@@ -301,7 +332,7 @@
       }
 
       .hero {
-        padding: 62px 0;
+        padding: 55px 0;
       }
 
       .nav {
@@ -334,6 +365,15 @@
     <!-- Main Introduction -->
     <section class="hero">
       <div class="wrap">
+
+        <div class="profile-photo">
+          <img
+            src="IMG_1515.jpeg"
+            alt="Ahmed Zidan - Agricultural Engineer"
+            width="230"
+            height="230"
+          >
+        </div>
 
         <div class="eyebrow">
           Agricultural Engineer · Egypt
